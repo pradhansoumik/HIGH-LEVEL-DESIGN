@@ -193,7 +193,7 @@ Add New Partition / Delete Partition → Change the Hash Function → Re-Hashing
 
 #### Solution
 
->>> Consistent Hashing
+> Consistent Hashing
 
 ---
 
@@ -278,7 +278,7 @@ Table-2:
 |---|---|---|---|
 | 123 | abc | 2000 | 1000 |
 
->>> Common Key: User_UUID → JOIN is Possible
+> Common Key: User_UUID → JOIN is Possible
 
 Use Case:
 
@@ -382,7 +382,7 @@ Change:
 - Partition: 100 → 200
 - Partition: 100 → 50
 
-*** Data Load determines the partition. ***
+**Data Load determines the partition.**
 
 - Rebalancing:
 
@@ -398,4 +398,4 @@ Reasons to Rebalance:
 - If a schema like Directory based partitioning is present, it will make Rebalancing much more difficult.
   - Because it can create a Single Point of Failure.
 
-**Solution for Rebalancing : Consistent Hashing**
+> **Solution for Rebalancing : Consistent Hashing**
